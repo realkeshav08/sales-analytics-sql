@@ -6,7 +6,6 @@ __pycache__/
 .Python
 env/
 venv/
-.env
 .venv/
 ENV/
 *.egg-info/
@@ -34,7 +33,6 @@ data/powerbi/*.xlsx
 logs/
 
 # Local/Private Configs
-.env.local
 .env.*.local
 
 # OS
@@ -42,7 +40,6 @@ logs/
 Thumbs.db
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -54,3 +51,5 @@ Thumbs.db
 # Reports and Figures
 reports/
 figures/
+config.bat
+node_modules
